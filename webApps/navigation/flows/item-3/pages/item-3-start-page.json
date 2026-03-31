@@ -1,0 +1,24 @@
+{
+  "title": "Item 3",
+  "description": "",
+  "variables": {
+    "employeeListSDP2": {
+      "type": "vb/ServiceDataProvider",
+      "defaultValue": {
+        "endpoint": "businessObjects/getall_Employee",
+        "keyAttributes": "id",
+        "itemsPath": "items",
+        "responseType": "getallEmployeeResponse2"
+      }
+    }
+  },
+  "metadata": {},
+  "types": {
+  },
+  "eventListeners": {
+  },
+  "imports": {
+    "components": {
+   }
+  }
+}

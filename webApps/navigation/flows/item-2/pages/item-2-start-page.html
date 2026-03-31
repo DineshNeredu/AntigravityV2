@@ -1,0 +1,20 @@
+<oj-vb-fragment id="page-header" bridge="[[vbBridge]]" name="page-header">
+  <oj-vb-fragment-param name="title" value="Item 2"></oj-vb-fragment-param>
+  <template slot="actions">
+  </template>
+</oj-vb-fragment>
+<div class="oj-flex">
+  <div class="oj-panel oj-flex-item oj-sm-12 oj-md-12">
+    <div class="oj-flex">
+      <div class="oj-flex-item oj-sm-12 oj-md-12">
+        <oj-form-layout columns="3" max-columns="3">
+          <oj-input-text label-hint="name" value="{{ $variables.selectedObj.name }}"></oj-input-text>
+          <oj-input-text label-hint="Designation" value="{{ $variables.selectedObj.designation }}"></oj-input-text>
+          <oj-input-text label-hint="Type" value="{{ $variables.selectedObj.E_type }}"></oj-input-text>
+        </oj-form-layout>
+      </div>
+    </div>
+  </div>
+</div>
+
+

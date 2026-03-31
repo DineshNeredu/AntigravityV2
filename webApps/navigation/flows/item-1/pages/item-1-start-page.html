@@ -1,0 +1,13 @@
+<oj-vb-fragment id="page-header" bridge="[[vbBridge]]" name="page-header">
+  <oj-vb-fragment-param name="title" value="Item 1"></oj-vb-fragment-param>
+  <template slot="actions">
+  </template>
+</oj-vb-fragment>
+<div class="oj-flex">
+  <oj-table scroll-policy="loadMoreOnScroll" class="oj-flex-item oj-sm-12 oj-md-12"
+    data="[[$variables.employeeListSDP]]"
+    columns='[{"headerText":"Id","field":"id"},{"headerText":"Name","field":"name"},{"headerText":"Designation","field":"designation"},{"headerText":"Type","field":"E_type"}]'
+    on-first-selected-row-changed="[[$listeners.tableFirstSelectedRow]]" selection-mode.row="single"></oj-table>
+</div>
+
+

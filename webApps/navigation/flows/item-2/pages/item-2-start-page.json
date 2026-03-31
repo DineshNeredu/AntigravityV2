@@ -1,0 +1,32 @@
+{
+  "title": "Item 2",
+  "description": "",
+  "variables": {
+    "selectedObj": {
+      "type": "object",
+      "input": "fromCaller"
+    }
+  },
+  "metadata": {},
+  "types": {},
+  "eventListeners": {
+    "vbEnter": {
+      "chains": [
+        {
+          "chain": "PageVbEnterChain"
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-form-layout": {
+        "path": "ojs/ojformlayout"
+      },
+      "oj-input-text": {
+        "path": "ojs/ojinputtext"
+      }
+
+   }
+  }
+}

@@ -1,0 +1,20 @@
+{
+    "backends": {
+        "ORDS": {
+            "servers": [
+                {
+                    "url": "http://129.158.228.138:8080/ords/pdsc/PDSC",
+                    "description": "Ords Pdsc PDSC",
+                    "x-vb": {
+                        "authentication": {
+                            "authenticated": {
+                                "type": "basic",
+                                "credentials": "vb_b931fc98-be36-4991-8b2b-c41a3db9c4d3"
+                            }
+                        }
+                    }
+                }
+            ]
+        }
+      }
+}

@@ -1,0 +1,75 @@
+{
+    "fields": [
+        {
+            "type": "number",
+            "name": "id",
+            "internal": false,
+            "key": true,
+            "oid": "b185982a-9093-4f98-9c75-6c1ca48f9656",
+            "required": true,
+            "unique": true,
+            "displayLabel": "Id"
+        },
+        {
+            "type": "datetime",
+            "name": "creationDate",
+            "internal": false,
+            "oid": "1e7b90c5-fa3f-4b6e-8414-67a9c0bd4027",
+            "displayLabel": "Created",
+            "historyType": "timeCreated"
+        },
+        {
+            "type": "datetime",
+            "name": "lastUpdateDate",
+            "internal": false,
+            "oid": "11be0887-7f94-45e0-b3f7-2cfd7e9dbda2",
+            "displayLabel": "Last Updated",
+            "historyType": "timeUpdated"
+        },
+        {
+            "type": "string",
+            "name": "createdBy",
+            "internal": false,
+            "oid": "a542220d-9b32-40e1-8de1-0b2a346829d1",
+            "displayLabel": "Created By",
+            "historyType": "createdBy"
+        },
+        {
+            "type": "string",
+            "name": "lastUpdatedBy",
+            "internal": false,
+            "oid": "64e76d49-67aa-43ab-95a2-3d88528fe78a",
+            "displayLabel": "Last Updated By",
+            "historyType": "updatedBy"
+        },
+        {
+            "type": "number",
+            "name": "versionNumber",
+            "internal": false,
+            "oid": "992786cf-3b41-42db-b45c-852eea5bc200",
+            "displayLabel": "Version Number",
+            "historyType": "versionNumber"
+        },
+        {
+            "type": "string",
+            "name": "name",
+            "oid": "5e21b5a9-2fe4-4293-a2d5-edeb35008862",
+            "displayLabel": "Name"
+        },
+        {
+            "type": "string",
+            "name": "designation",
+            "oid": "1d72a46a-63db-4cad-9db0-0ee8c3b962a4",
+            "displayLabel": "Designation"
+        },
+        {
+            "type": "string",
+            "name": "E_type",
+            "oid": "29bb88e9-7b28-44d4-ac8c-152b5f5c67d0",
+            "displayLabel": "Type"
+        }
+    ],
+    "name": "Employee",
+    "oid": "71406e18-788e-4e71-81d7-538805916e7a",
+    "displayLabel": "Employee"
+}
